@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "yakz",
+  "kind": "effect",
+  "style": "filter-eq",
+  "family": "Filter",
+  "tags": ["envelope-follower", "filter", "formant", "sidechain", "circuit-bent", "pedal-style", "bass", "keys"],
+  "clap": ["audio-effect", "filter", "stereo"],
+  "vst3": "Fx|Filter"
+}

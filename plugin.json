@@ -1,0 +1,28 @@
+{
+  "name": "Yakz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.3.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Qckz",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "YAKZ",
+  "knobs": [
+    { "parameter": 5, "label": "Gain" },
+    { "parameter": 4, "label": "Peak" },
+    { "parameter": 11, "label": "Mix" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 1, "label": "Mode" },
+    { "parameter": 9, "label": "Voice" },
+    { "parameter": 3, "label": "Range" }
+  ],
+  "file32": "VST/yakz-arm32.so",
+  "file64": "VST/yakz-arm64.so",
+  "description": "An envelope filter / auto-wah: your playing sweeps a resonant filter (GAIN, PEAK, MODE LP/BP/HP/MIX, RESPONSE, RANGE, BOOST, SWEEP up/down), plus Vowel and Formant voices that talk, a sidechain TRIGGER fed by DualBank SC Send, MIX, LEVEL and a BENT page of circuit bends.",
+  "author": "GreasyCratez",
+  "url": "",
+  "license": "MIT"
+}
