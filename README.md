@@ -1,5 +1,7 @@
 # Yakz
 
+![Yakz](docs/screenshots/yakz.png)
+
 An envelope filter / auto-wah insert effect for Akai MPC standalones, by GreasyCratez. It is modelled on the
 Q-Tron+ style of envelope filter (the Mu-Tron III lineage): play harder and a resonant filter opens and closes with
 you, through an optical (photocell) response. On top of the real pedal's controls it adds two voices of our own,
