@@ -8,7 +8,7 @@ you, through an optical (photocell) response. On top of the real pedal's control
 **Vowel** (three formant peaks gliding through vowels) and **Formant** (two throat peaks riding the sweep), and a
 **sidechain trigger**: the sweep can follow another track through the DualBank SC Send.
 
-Version 0.3.0 · formerly Quackz (the uid is unchanged) · uid `Qckz` · effect · 20 parameters · 19 programs.
+Version 0.3.1 · formerly Quackz (the uid is unchanged) · uid `Qckz` · effect · 20 parameters · 19 programs.
 
 ## Controls
 
@@ -164,6 +164,7 @@ python tools/build_all.py
 
 ## Changes
 
+- 0.3.1 (2026-12-31): skin only: the pedal and its control deck lie on a butcher-block desk. No sound change.
 - 0.3.0 (2026-12-14): first public release. More detailed pedal graphics (mouth, letters, print, screws, knob collars, enamel). No sound change.
 - 0.2.0 (2026-12-14): renamed to Yakz; 3D pedal skin (Blender plate, live pointers), Q-Link desk redrawn. No sound change.
 - 0.1.0 (2026-12-09): first build.
